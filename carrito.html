@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito de Compras</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="javascript/carritoServicio.js" defer></script>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">
+        <img src="img/logo1.png" id="logo">
+      </a>
+      <div class="nav-center">
+        <a href="index.html">Productos</a>
+        <a href="carrito.html">Carrito</a>
+      </div>
+      <a href="carrito.html" id="cart">
+        <img src="img/carrito1.png" id="carrito">
+        <span id="cuenta-carrito">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <section id="carrito-vacio">
+    ¡Ups! El carrito está vacío. <a href="index.html">Elige algunos productos</a>
+  </section>
+
+  <section id="lista-carrito"></section>
+
+  <section id="totales" class="escondido">
+    <p>Total unidades: <span id="cantidad">0</span></p>
+    <p>Total precio: $<span id="precio">0</span></p>
+    <button id="comprar">Comprar</button>
+    <button id="reiniciar">Reiniciar</button>
+  </section>
+
+  <footer>
+    <p>© 2025 Gutierrez Poma Elmer Ramiro</p>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      actualizarNumeroCarrito();
+      actualizarTotales();
+      revisarMensajeVacio();
+      mostrarCarrito();
+      const btnReiniciar = document.getElementById("reiniciar");
+      if (btnReiniciar) {
+        btnReiniciar.addEventListener("click", () => {
+          reiniciarCarrito();
+        });
+      }
+      const btnComprar = document.getElementById("comprar");
+      if (btnComprar) {
+        btnComprar.addEventListener("click", () => {
+          comprarCarrito();
+        });
+      }
+    });
+  </script>
+</body>
+</html>

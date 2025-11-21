@@ -1,0 +1,107 @@
+#productos-contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.tarjeta-producto {
+  background-color: var(--color-acento-claro);
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 220px;
+  text-align: center;
+  padding: 15px;
+  transition: transform 200ms ease-in-out;
+}
+
+.tarjeta-producto:hover {
+  transform: translateY(-5px);
+}
+
+.tarjeta-producto img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.tarjeta-producto h3 {
+  font-size: 1.1rem;
+  margin: 5px 0;
+  color: var(--color-texto);
+}
+
+.precio {
+  font-weight: bold;
+  color: var(--color-acento);
+  margin: 8px 0;
+}
+
+.tarjeta-producto button {
+  background-color: var(--color-acento);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background-color 200ms;
+}
+
+.tarjeta-producto button:hover {
+  background-color: #d94f2c;
+}
+
+main section span {
+  display: block;
+  text-align: center;
+  font-size: 1.2rem;
+  margin: 10px;
+  color: var(--color-texto);
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+nav a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--color-texto);
+  font-weight: 500;
+}
+
+/* Logo izquierda */
+#logo {
+  width: 80px;
+  height: auto;
+}
+
+/* Carrito derecha */
+#carrito {
+  width: 160px;
+  height: auto;
+}
+
+/* Contador separado del carrito */
+#cuenta-carrito {
+  background-color: var(--color-acento);
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  text-align: center;
+  line-height: 24px;
+  font-size: 0.8rem;
+  margin-left: 8px;   /* separa el contador del carrito */
+  position: relative; /* evita superposición */
+}
